@@ -1,0 +1,1311 @@
+{
+ "app": "brooke-planner",
+ "v": 1,
+ "saved": "2026-12-22T06:07:00.834Z",
+ "docs": {
+  "bills": {
+   "items": {
+    "b01": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-07-09",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "",
+     "paid": true,
+     "who": "Refund"
+    },
+    "b02": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Fall",
+     "date": "2026-08-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "Paid with summer savings",
+     "paid": true,
+     "who": "Amanda"
+    },
+    "b03": {
+     "act": 1093.7,
+     "auto": false,
+     "cat": "Rent Fall",
+     "date": "2026-08-01",
+     "from": "Summer Savings",
+     "kind": "Rent",
+     "min": 1093.7,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b04": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-08-09",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "",
+     "paid": true,
+     "who": "Refund"
+    },
+    "b05": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Fall",
+     "date": "2026-09-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "Paid with summer savings",
+     "paid": true,
+     "who": "Amanda"
+    },
+    "b06": {
+     "act": 870,
+     "auto": false,
+     "cat": "Rent Fall",
+     "date": "2026-09-01",
+     "from": "Summer Savings",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b07": {
+     "act": 97.5,
+     "auto": true,
+     "cat": "Utilities Fall",
+     "date": "2026-09-01",
+     "from": "Summer Savings",
+     "kind": "Utilities",
+     "min": 184.5,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b08": {
+     "act": 198.5,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-09-08",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b09": {
+     "act": 176.5,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-09-22",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b10": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-09-30",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "Pay with September Savings",
+     "paid": true,
+     "who": "Add to savings"
+    },
+    "b11": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Fall",
+     "date": "2026-10-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": true,
+     "who": "Amanda"
+    },
+    "b12": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Fall",
+     "date": "2026-10-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b13": {
+     "act": 115.45,
+     "auto": true,
+     "cat": "Utilities Fall",
+     "date": "2026-10-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 184.5,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b14": {
+     "act": 145.33,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-10-06",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b15": {
+     "act": 145.33,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-10-20",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b16": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-10-31",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "Pay with October Savings",
+     "paid": true,
+     "who": "Add to savings"
+    },
+    "b17": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Fall",
+     "date": "2026-11-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": true,
+     "who": "Amanda"
+    },
+    "b18": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Fall",
+     "date": "2026-11-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b19": {
+     "act": 149.2,
+     "auto": true,
+     "cat": "Utilities Fall",
+     "date": "2026-11-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 184.5,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b20": {
+     "act": 145.33,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-11-03",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b21": {
+     "act": 102,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-11-17",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b22": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-11-30",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "Pay with November Savings",
+     "paid": true,
+     "who": "Add to savings"
+    },
+    "b23": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Fall",
+     "date": "2026-12-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": true,
+     "who": "Amanda"
+    },
+    "b24": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Fall",
+     "date": "2026-12-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b25": {
+     "act": 142.75,
+     "auto": true,
+     "cat": "Utilities Fall",
+     "date": "2026-12-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 184.5,
+     "note": "",
+     "paid": true,
+     "who": "Apartment"
+    },
+    "b26": {
+     "act": 6.01,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-12-01",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 123.5,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b27": {
+     "act": 0,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-12-15",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": true,
+     "who": "Fall Savings"
+    },
+    "b28": {
+     "act": 0,
+     "auto": false,
+     "cat": "Savings Fall",
+     "date": "2026-12-29",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 80.17,
+     "note": "",
+     "paid": true,
+     "parts": {
+      "ci": 0,
+      "nmxxta3umzq1": 0
+     },
+     "plan": {
+      "ci": 69.55,
+      "nmxxta3umzq1": 10.62
+     },
+     "who": "Fall Savings"
+    },
+    "b29": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Fall",
+     "date": "2026-12-31",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with December Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b30": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Spring",
+     "date": "2027-01-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "b31": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-01-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "Pay with Fall Refund",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b32": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-01-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "Pay with Fall Refund",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b33": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-01-12",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b34": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-01-26",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b35": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-01-31",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with January Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b36": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Spring",
+     "date": "2027-02-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "b37": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-02-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "Pay with Fall Refund",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b38": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-02-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "Pay with Fall Refund",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b39": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-02-09",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b40": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-02-23",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b41": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-02-28",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with Feb Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b42": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Spring",
+     "date": "2027-03-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "b43": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-03-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b44": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-03-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b45": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-03-09",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b46": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-03-23",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b47": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-03-31",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with March Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b48": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Spring",
+     "date": "2027-04-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "b49": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-04-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b50": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-04-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b51": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-04-06",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b52": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-04-20",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b53": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-04-30",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 247,
+     "note": "Pay with April Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b54": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Spring",
+     "date": "2027-05-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "b55": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-05-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b56": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-05-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b57": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-05-04",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 67,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "b58": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-05-31",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with May Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b59": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-06-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b60": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-06-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b61": {
+     "act": 134,
+     "auto": false,
+     "cat": "Car insurance Spring",
+     "date": "2027-06-30",
+     "from": "Work Income",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 134,
+     "note": "Pay with June Savings",
+     "paid": false,
+     "who": "Add to savings"
+    },
+    "b62": {
+     "act": 870,
+     "auto": true,
+     "cat": "Rent Spring",
+     "date": "2027-07-01",
+     "from": "Refund",
+     "kind": "Rent",
+     "min": 870,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "b63": {
+     "act": null,
+     "auto": true,
+     "cat": "Utilities Spring",
+     "date": "2027-07-01",
+     "from": "Refund",
+     "kind": "Utilities",
+     "min": 130,
+     "note": "",
+     "paid": false,
+     "who": "Apartment"
+    },
+    "ci2027-01-01": {
+     "act": 780,
+     "auto": false,
+     "cat": "Car insurance",
+     "date": "2027-01-01",
+     "from": "Savings",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 804,
+     "note": "",
+     "paid": true,
+     "who": ""
+    },
+    "ci2027-07-01": {
+     "act": 780,
+     "auto": false,
+     "cat": "Car insurance",
+     "date": "2027-07-01",
+     "from": "Savings",
+     "gone": true,
+     "kind": "Car insurance",
+     "min": 804,
+     "note": "",
+     "paid": true,
+     "who": ""
+    },
+    "ci2028-01-01": {
+     "act": 780,
+     "auto": false,
+     "cat": "Car insurance",
+     "date": "2026-12-17",
+     "from": "Savings",
+     "gone": false,
+     "kind": "Car insurance",
+     "min": 780,
+     "note": "",
+     "paid": true,
+     "who": ""
+    },
+    "ci2028-07-01": {
+     "act": null,
+     "auto": false,
+     "cat": "Car insurance",
+     "date": "2027-06-17",
+     "from": "Savings",
+     "gone": false,
+     "kind": "Car insurance",
+     "min": 780,
+     "note": "",
+     "paid": false,
+     "who": ""
+    },
+    "pay20270518": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Spring",
+     "date": "2027-05-18",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Spring Savings"
+    },
+    "pay20270601": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Summer",
+     "date": "2027-06-01",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Summer Savings"
+    },
+    "pay20270615": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Summer",
+     "date": "2027-06-15",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Summer Savings"
+    },
+    "pay20270629": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Summer",
+     "date": "2027-06-29",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Summer Savings"
+    },
+    "pay20270713": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Summer",
+     "date": "2027-07-13",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Summer Savings"
+    },
+    "pay20270727": {
+     "act": null,
+     "auto": false,
+     "cat": "Savings Summer",
+     "date": "2027-07-27",
+     "from": "Work Income",
+     "kind": "Savings",
+     "min": 0,
+     "note": "",
+     "paid": false,
+     "who": "Summer Savings"
+    },
+    "ph20270601": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Summer",
+     "date": "2027-06-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    },
+    "ph20270701": {
+     "act": 45,
+     "auto": false,
+     "cat": "Phone bill Summer",
+     "date": "2027-07-01",
+     "from": "Work Income",
+     "kind": "Phone bill",
+     "min": 45,
+     "note": "",
+     "paid": false,
+     "who": "Amanda"
+    }
+   }
+  },
+  "spent": {
+   "items": {
+    "s01": {
+     "act": 15,
+     "date": "2026-09-08",
+     "note": ""
+    },
+    "s02": {
+     "act": 30,
+     "date": "2026-09-14",
+     "note": ""
+    },
+    "s03": {
+     "act": 30,
+     "date": "2026-09-18",
+     "note": ""
+    },
+    "s04": {
+     "act": 40,
+     "date": "2026-09-27",
+     "note": ""
+    },
+    "s05": {
+     "act": 50,
+     "date": "2026-10-01",
+     "note": ""
+    },
+    "s06": {
+     "act": 45,
+     "date": "2026-10-15",
+     "note": ""
+    },
+    "s07": {
+     "act": 50,
+     "date": "2026-10-25",
+     "note": ""
+    },
+    "s08": {
+     "act": 77,
+     "date": "2026-10-31",
+     "note": ""
+    },
+    "s09": {
+     "act": 157,
+     "date": "2026-11-04",
+     "note": ""
+    },
+    "s10": {
+     "act": 69.54,
+     "date": "2026-11-12",
+     "note": ""
+    },
+    "s11": {
+     "act": 16,
+     "date": "2026-11-13",
+     "note": ""
+    },
+    "s12": {
+     "act": 15,
+     "date": "2026-11-15",
+     "note": ""
+    },
+    "s13": {
+     "act": 17,
+     "date": "2026-11-17",
+     "note": ""
+    },
+    "s14": {
+     "act": 15,
+     "date": "2026-11-20",
+     "note": ""
+    },
+    "s15": {
+     "act": 22,
+     "date": "2026-11-21",
+     "note": ""
+    },
+    "s16": {
+     "act": 17,
+     "date": "2026-11-22",
+     "note": ""
+    },
+    "s17": {
+     "act": 35,
+     "date": "2026-11-24",
+     "note": ""
+    },
+    "s18": {
+     "act": 20,
+     "date": "2026-11-25",
+     "note": ""
+    },
+    "s19": {
+     "act": 16,
+     "date": "2026-11-30",
+     "note": ""
+    },
+    "s20": {
+     "act": 23,
+     "date": "2026-12-02",
+     "note": ""
+    },
+    "s21": {
+     "act": 27,
+     "date": "2026-12-05",
+     "note": ""
+    },
+    "s22": {
+     "act": 129.54,
+     "date": "2026-12-08",
+     "note": ""
+    },
+    "s23": {
+     "act": 144,
+     "date": "2026-12-15",
+     "note": ""
+    }
+   }
+  },
+  "tasks": {
+   "items": {
+    "nmxxw7fa4c8b": {
+     "cid": "c-bio",
+     "cls": "Biology",
+     "date": "2026-12-21",
+     "gone": true,
+     "name": "test",
+     "sem": "f26",
+     "status": "Not started",
+     "time": "11:59pm"
+    }
+   }
+  },
+  "info": {
+   "classes": {
+    "c-bio": {
+     "name": "Biology",
+     "sem": "f26"
+    },
+    "c-bl1": {
+     "name": "Biology Lab",
+     "sem": "f26"
+    },
+    "c-bl2": {
+     "name": "Bio Lab II",
+     "sem": "s27"
+    },
+    "c-cor": {
+     "name": "Corrections",
+     "sem": "s27"
+    },
+    "c-hc": {
+     "name": "Human Communications",
+     "sem": "f26"
+    },
+    "c-ib2": {
+     "name": "Intro Bio II",
+     "sem": "s27"
+    },
+    "c-ile": {
+     "name": "Intro to Law Enforcement",
+     "sem": "f26"
+    },
+    "c-jdj": {
+     "name": "Juvenile Delinquency & Justice",
+     "sem": "s27"
+    },
+    "c-lit": {
+     "name": "American Literature I",
+     "sem": "s27"
+    },
+    "c-tjp": {
+     "name": "The Judicial Process",
+     "sem": "f26"
+    }
+   },
+   "done": {
+    "Biology": 26,
+    "Biology Lab": 9,
+    "Human Communications": 25,
+    "Intro to Law Enforcement": 18,
+    "Other": 1,
+    "The Judicial Process": 27
+   },
+   "goals": {
+    "nmxxta3umzq1": {
+     "date": "2027-05-01",
+     "gone": false,
+     "name": "Emergency",
+     "saved": 54.5,
+     "target": 150
+    }
+   },
+   "loans": {
+    "past1": {
+     "amt": 2419.71,
+     "date": null,
+     "gone": false,
+     "name": "Fall 2025",
+     "rate": 0,
+     "type": "past"
+    },
+    "past2": {
+     "amt": 2354.62,
+     "date": null,
+     "gone": false,
+     "name": "Spring 2026",
+     "rate": 0,
+     "type": "past"
+    }
+   },
+   "refund": 2676.94,
+   "refunds": {
+    "f26": {
+     "aid": {
+      "hope": 0,
+      "horatio": 1000,
+      "pell": 3698,
+      "sub": 2250,
+      "unsub": 3000
+     },
+     "carry": 2178.2,
+     "cost": {
+      "books": null,
+      "loanfee": 30.5,
+      "other": null,
+      "tuition": 2160.5
+     },
+     "extra": 339.74,
+     "rent": 5272.5,
+     "save": 2109,
+     "total": 7347
+    },
+    "s27": {
+     "aid": {
+      "hope": 0,
+      "horatio": 1000,
+      "pell": 3698,
+      "sub": 2250,
+      "unsub": 3000
+     },
+     "carry": null,
+     "cost": {
+      "books": null,
+      "loanfee": 30.5,
+      "other": null,
+      "tuition": 2160.5
+     },
+     "cut": 410,
+     "extra": null,
+     "own": null,
+     "rent": 5272.5,
+     "save": 2000,
+     "total": null
+    },
+    "u27": {
+     "carry": null,
+     "extra": null,
+     "rent": 2109,
+     "save": 0,
+     "total": 0
+    }
+   },
+   "schools": {
+    "f26": "Dalton State",
+    "s27": "Dalton State",
+    "u27": "Dalton State"
+   },
+   "set": {
+    "autoMin": true,
+    "name": "Brooke",
+    "costs": [
+     {
+      "n": "Rent",
+      "m": 870,
+      "y": 10440
+     },
+     {
+      "n": "Pest control",
+      "m": 7,
+      "y": 84
+     },
+     {
+      "n": "Waiver program",
+      "m": 73.5,
+      "y": 882
+     },
+     {
+      "n": "Water",
+      "m": 25,
+      "y": 300
+     },
+     {
+      "n": "Sewer",
+      "m": 25,
+      "y": 300
+     },
+     {
+      "n": "Gas",
+      "m": 25,
+      "y": 300
+     },
+     {
+      "n": "Electric",
+      "m": 25,
+      "y": 300
+     },
+     {
+      "n": "Trash",
+      "m": 5,
+      "y": 60
+     },
+     {
+      "n": "Rentistry",
+      "m": 9,
+      "y": 108
+     },
+     {
+      "n": "Insurance",
+      "m": 15,
+      "y": 120
+     },
+     {
+      "n": "Utility billing fee",
+      "m": null,
+      "y": 79.2
+     },
+     {
+      "n": "Parking",
+      "m": null,
+      "y": 35
+     },
+     {
+      "n": "New account",
+      "m": null,
+      "y": 30
+     },
+     {
+      "n": "Help with utilities",
+      "m": -25,
+      "y": -275
+     }
+    ],
+    "links": {
+     "school": [
+      {
+       "n": "GAVIEW (D2L)",
+       "b": "Classes and grades",
+       "u": "https://go.view.usg.edu/d2l/login"
+      },
+      {
+       "n": "Roadrunner portal",
+       "b": "Dalton State",
+       "u": "https://roadrunner.daltonstate.edu/"
+      },
+      {
+       "n": "LockDown Browser",
+       "b": "Computer requirements",
+       "u": "https://support.respondus.com/hc/en-us/articles/4409607170459-What-are-the-computer-requirements-for-installations-of-Respondus-LockDown-Browser"
+      }
+     ],
+     "apartment": [
+      {
+       "n": "Resident portal",
+       "b": "Rent and maintenance requests",
+       "u": "https://shilohgreen.residentportal.com/auth"
+      }
+     ]
+    }
+   }
+  },
+  "header": {
+   "img": null,
+   "pos": 50,
+   "use": "hearts"
+  }
+ }
+}
